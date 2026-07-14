@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 .DS_Store
+logs/
 
 # large downloaded/derived data — regenerate via scripts/download_data.py + preprocess_data.py
 data/raw/
@@ -11,4 +12,4 @@ data/test_stats.p
 
 # model artifacts — regenerate via train.py / generate.py
 checkpoints/
-results/
+results/*.txt
