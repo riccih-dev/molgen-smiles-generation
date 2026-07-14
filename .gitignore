@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# large downloaded/derived data — regenerate via scripts/download_data.py + preprocess_data.py
+data/raw/
+data/smiles_train.txt
+data/smiles_test.txt
+data/encoded_cache*.pt
+data/test_stats.p
+
+# model artifacts — regenerate via train.py / generate.py
+checkpoints/
+results/
